@@ -1,5 +1,5 @@
 """Sobe o Nav2 (sem AMCL separado do SLAM): map_server, amcl, planner, controller,
-behaviors, bt_navigator. Requer arena + spawn_robot da Pessoa A ja rodando."""
+behaviors, bt_navigator. Requer arena + spawn_robot ja rodando."""
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription

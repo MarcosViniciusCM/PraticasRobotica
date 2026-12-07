@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Manda o robo a uma estacao pelo NOME via NavigateToPose (frame map).
 Uso: ros2 run my_robot_nav go_to_station.py RACK_A   [--stations caminho.json]
-Para a Pessoa C: from go_to_station import StationNavigator; ok, t = nav.go_to('RACK_A')."""
+from go_to_station import StationNavigator; ok, t = nav.go_to('RACK_A')."""
 import json, math, os, sys, time
 import rclpy
 from rclpy.action import ActionClient

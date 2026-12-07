@@ -40,11 +40,11 @@ projeto_ws/
 └── src/
     ├── aws-robomaker-small-warehouse-world/    # Mundo 3D do galpão AWS
     ├── warehouse_task_challenge/               # Avaliador, obstáculos móveis e config/challenge.yaml
-    ├── my_robot_control/                       # Pessoa A: URDF, diff_drive_controller, ponte /cmd_vel e spawn
-    ├── my_robot_estimation/                    # Pessoa A: sensores (IMU, ruído) e Filtro de Kalman (EKF)
-    ├── my_robot_slam/                          # Pessoa A: Lidar 2D, odometria ruidosa (odom_tf_node) e SLAM
-    ├── my_robot_nav/                           # Pessoa B: mapa galpao.yaml/.pgm, AMCL, Nav2 e benchmark
-    └── my_robot_task_planner/                  # Pessoa C: planejador ótimo (DP), Behavior Tree e launches
+    ├── my_robot_control/                       # URDF, diff_drive_controller, ponte /cmd_vel e spawn
+    ├── my_robot_estimation/                    # sensores (IMU, ruído) e Filtro de Kalman (EKF)
+    ├── my_robot_slam/                          # Lidar 2D, odometria ruidosa (odom_tf_node) e SLAM
+    ├── my_robot_nav/                           # mapa galpao.yaml/.pgm, AMCL, Nav2 e benchmark
+    └── my_robot_task_planner/                  # planejador ótimo (DP), Behavior Tree e launches
 ```
 
 ### Compilação e Execução em Comando Único (Recomendado)

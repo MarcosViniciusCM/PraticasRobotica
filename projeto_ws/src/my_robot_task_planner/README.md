@@ -1,4 +1,4 @@
-# Pessoa C — Planejamento de Tarefas e Árvore de Comportamentos (`my_robot_task_planner`)
+# Planejamento de Tarefas e Árvore de Comportamentos (`my_robot_task_planner`)
 
 Pacote responsável pelo planejamento ótimo de sequência de tarefas e pela execução reativa da missão do `warehouse_task_challenge` usando **Árvore de Comportamentos (Behavior Tree)**.
 

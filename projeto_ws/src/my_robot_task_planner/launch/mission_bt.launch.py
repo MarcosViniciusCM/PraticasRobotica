@@ -1,4 +1,4 @@
-"""Launch do no da Arvore de Comportamentos (Pessoa C).
+"""Launch do no da Arvore de Comportamentos.
 
 Uso (com arena + spawn_robot + nav2 ja rodando):
     ros2 launch my_robot_task_planner mission_bt.launch.py

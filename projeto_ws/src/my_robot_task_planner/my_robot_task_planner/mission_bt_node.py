@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""No ROS 2 da Pessoa C: Planejamento de Tarefas com Arvore de Comportamentos.
+"""No ROS 2: Planejamento de Tarefas com Arvore de Comportamentos.
 
 Integra:
 - Avaliador da Prova 04 (/challenge04/start, get_task, mission, commands, events, score)
-- Navegacao Nav2 da Pessoa B (action navigate_to_pose no frame map)
+- Navegacao Nav2 (action navigate_to_pose no frame map)
 - Estimativa de pose do AMCL (/amcl_pose) para replanejamento a partir da posicao atual
 - Planejador otimo exato (DP com dependencias) e Arvore de Comportamentos reativa
 """

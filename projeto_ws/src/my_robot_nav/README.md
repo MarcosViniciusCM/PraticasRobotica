@@ -1,9 +1,9 @@
-# Pessoa B – Navegação (Nav2)
+# Navegação (Nav2)
 
 ## Como usar
 1. `sudo apt install ros-humble-navigation2 ros-humble-nav2-bringup`
 2. `cd ~/ros2_ws && colcon build --packages-select my_robot_nav --base-paths entrega_B/src && source install/setup.bash`
-3. Com arena + `spawn_robot.launch.py` (Pessoa A) rodando: `ros2 launch my_robot_nav nav.launch.py`
+3. Com arena + `spawn_robot.launch.py` rodando: `ros2 launch my_robot_nav nav.launch.py`
 4. `ros2 run my_robot_nav go_to_station.py RACK_A` (usa `warehouse_task_challenge/config/stations.json`)
 5. `ros2 run my_robot_nav benchmark_routes.py --out results/bench.csv`
 
