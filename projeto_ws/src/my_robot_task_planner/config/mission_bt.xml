@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<!-- Arvore de Comportamentos da missao logistica (formato Groot / BehaviorTree.CPP v3). -->
+<root main_tree_to_execute="WarehouseMissionRoot">
+  <BehaviorTree ID="WarehouseMissionRoot">
+    <ReactiveFallback name="WarehouseMissionRoot">
+      <Condition ID="IsMissionFinished" name="IsMissionFinished?"/>
+
+      <Sequence name="HandleDynamicReplan">
+        <Condition ID="NeedsDynamicReplan" name="NeedsDynamicReplan?"/>
+        <Action ID="CancelActiveNavigation" name="CancelActiveNavigation"/>
+        <Action ID="RefreshMissionFromEvaluator" name="RefreshMissionFromEvaluator"/>
+        <Action ID="ComputeAndSubmitDynamicPlan" name="ComputeAndSubmitDynamicPlan"/>
+        <Action ID="SendReplanAck" name="SendReplanAck"/>
+      </Sequence>
+
+      <Sequence name="EnsureStartedAndPlanned">
+        <Condition ID="NeedsStartOrInitialPlan" name="NeedsStartOrInitialPlan?"/>
+        <Action ID="WaitForSystemReady" name="WaitForSystemReady"/>
+        <Action ID="CallChallengeStart" name="CallChallengeStart"/>
+        <Action ID="ComputeAndSubmitInitialPlan" name="ComputeAndSubmitInitialPlan"/>
+      </Sequence>
+
+      <Sequence name="ExecuteNextTask">
+        <Action ID="SelectNextTask" name="SelectNextTask"/>
+        <ReactiveFallback name="EnsureAtTaskStation">
+          <Condition ID="AlreadyArrivedAtStation" name="AlreadyArrivedAtStation?"/>
+          <RetryUntilSuccessful num_attempts="4" name="RetryNavigate">
+            <Action ID="NavigateToTaskStation" name="NavigateToTaskStation"/>
+          </RetryUntilSuccessful>
+        </ReactiveFallback>
+        <Action ID="CompleteCurrentTask" name="CompleteCurrentTask"/>
+      </Sequence>
+    </ReactiveFallback>
+  </BehaviorTree>
+</root>

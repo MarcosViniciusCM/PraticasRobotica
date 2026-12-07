@@ -3,3 +3,9 @@ install/
 log/
 *.pyc
 __pycache__/
+projeto_ws/src/aws-robomaker-small-warehouse-world/
+projeto_ws/src/warehouse_task_challenge/
+projeto_ws/build/
+projeto_ws/install/
+projeto_ws/log/
+*:Zone.Identifier
