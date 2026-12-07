@@ -145,7 +145,7 @@ flowchart TD
 
 ## 4. Vídeo de Execução e Pontuação Obtida
 
-- **Vídeo de execução completa:** *(inserir link do vídeo no Google Drive / YouTube aqui)*
+- **Vídeo de execução completa:** *[video](https://drive.google.com/file/d/1zbVLE3t3wNEAhPqiK-CnkTthq6IEkudx/view?usp=drive_link)*
 - **Resultado validado nos logs oficiais do avaliador (com ruído ativo, 3 obstáculos móveis e evento dinâmico):**
 
 | Critério | Pontuação | Máximo | Detalhes |
@@ -189,9 +189,9 @@ flowchart TD
 
 ## 7. O Que Cada Integrante Fez
 
-- **Integrante A (Robô, Controle, Sensores, Estimação e SLAM):**
+- **Eric Alves (Robô, Controle, Sensores, Estimação e SLAM):**
   - Modelagem URDF/Xacro do `student_robot`, configuração do `gazebo_ros2_control` (`diff_drive_controller` e ponte `/cmd_vel`), implementação dos sensores com ruído (Lidar 2D, IMU, odometria ruidosa `odom_tf_node`), experimentos de Filtro de Kalman e mapeamento completo do armazém (`galpao.yaml` / `galpao.pgm`) com `slam_toolbox`.
-- **Integrante B (Localização e Navegação Autônoma — Nav2):**
+- **Marcos Vinícius (Localização e Navegação Autônoma — Nav2):**
   - Configuração da pilha Nav2 (`map_server`, AMCL, `planner_server` A\*, `controller_server` DWB, `behavior_server`, `bt_navigator` e `lifecycle_manager`), configuração dos costmaps global/local com desvio dinâmico em `/scan/out`, cliente de navegação por estação (`go_to_station.py`), script de benchmark (`benchmark_routes.py`) e diagnóstico inicial de derrapagem/DDS.
-- **Integrante C (Planejamento de Tarefas, Árvore de Comportamentos e Integração Final):**
+- **André Luiz (Planejamento de Tarefas, Árvore de Comportamentos e Integração Final):**
   - Implementação do planejador ótimo exato por programação dinâmica (`planner.py`), motor e nó ROS 2 da Árvore de Comportamentos reativa (`bt_core.py`, `mission_bt_node.py`, diagrama Groot `mission_bt.xml`), integração completa com `/challenge04/*` e replanejamento dinâmico (modo estático e aleatório), unificação do workspace (`projeto_ws`, `full_mission.launch.py`, `run_all.sh`) e calibração integrada final de física/AMCL/Nav2 (`mu1/mu2`, `do_beamskip`, `robot_radius: 0.28`).
